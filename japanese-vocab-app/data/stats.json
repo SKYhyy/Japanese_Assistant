@@ -1,0 +1,7279 @@
+{
+  "total_answered": 3495,
+  "correct_count": 3157,
+  "word_stats": {
+    "ルームメイト": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "ドキュメンタリー": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "壊れる-こわれる": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "アメリカ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "鍋-なべ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "辞める-やめる": {
+      "correct": 7,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "四時(間)-よじ(かん)": {
+      "correct": 1,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "父-ちち": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "耳-みみ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "私達-わたしたち": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "健康的-けんこうてき": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "フィクション": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "チーズ": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "点ける-つける": {
+      "correct": 13,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "上がる-あがる": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "千-せん": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "レシピ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "来週-らいしゅう": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "使う-つかう": {
+      "correct": 6,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "作る-つくる": {
+      "correct": 5,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "頃-ごろ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "パソコン": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "撮る-とる": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "午前-ごぜん": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "生-なま": {
+      "correct": 6,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "洗う-あらう": {
+      "correct": 8,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "カレー": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "花見-はなみ": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "玩具-おもちゃ": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "ペン": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "十匹-じゅっぴき": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "兄弟-きょうだい": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "寝る-ねる": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "戻る-もどる": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ポストカード": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "一人-ひとり": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "村-むら": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ロブスター": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "狭い-せまい": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "油っ濃い-あぶらっこい": {
+      "correct": 7,
+      "wrong": 5
+    },
+    "ポスター": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "餅-もち": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "カプチーノ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "雪-ゆき": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "茶色い-ちゃいろい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "チケット": {
+      "correct": 6,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "雨-あめ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "服-ふく": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "西口-にしぐち": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "家族-かぞく": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "今-いま": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "布団-ふとん": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "タブレット": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "面白い-おもしろい": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "椅子-いす": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "チェス": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "忘れる-わすれる": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "早い-はやい": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "さつまいも": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "に住んでいます-にすんでいます": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": -20
+    },
+    "洗濯機-せんたくき": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "暗い-くらい": {
+      "correct": 11,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "豆腐-とうふ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "三階-さんがい": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "すぐ": {
+      "correct": 1,
+      "wrong": 10
+    },
+    "パンケーキ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "大変-たいへん": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "スピーカー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "手袋-てぶくろ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "炒飯-チャーハン": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "四分-よんぷん": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "レジ袋-レジぶくろ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "スーツケース": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "船-ふね": {
+      "correct": 3,
+      "wrong": 5,
+      "weight_fix": -2
+    },
+    "壊す-こわす": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "話-はなし": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "柔道-じゅうどう": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "麒麟-きりん": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "店員-てんいん": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "御寺-おてら": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "煩い-うるさい": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "見る-みる": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ブラジル": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "歩く-あるく": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "原宿-はらじゅく": {
+      "correct": 3,
+      "wrong": 5,
+      "weight_fix": 0
+    },
+    "記事-きじ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "アクション": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "何匹-なんびき": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "本棚-はんだな": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "温かい-暖かい": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "人-ひと": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "切る-きる": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "クローゼット": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "コーナー": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "小さい-ちいさい": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "動画-どうが": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "外-そと": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "初めまして-はじめまして": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ニュース": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "お名前は-おなまえは": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "成る-なる": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "バレエ": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "難しい-むずかしい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "コインロッカー": {
+      "correct": 3,
+      "wrong": 3,
+      "weight_fix": 0
+    },
+    "欲しい-ほしい": {
+      "correct": 8,
+      "wrong": 5,
+      "weight_fix": 0
+    },
+    "泊まる-とまる": {
+      "correct": 7,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ヘッドホン": {
+      "correct": 5,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "遠い-とおい": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "飲む-のむ": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "危ない-あぶない": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "バンド": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "大晦日-おおみそか": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ステージ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "黒い-くろい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ホテル": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "行く-いく": {
+      "correct": 7,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "そろそろ": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ボードゲーム": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "水-みず": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "借りる-かりる": {
+      "correct": 5,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "バス": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "苺-いちご": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "食堂-しょくどう": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "九日-ここのか": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "入る-はいる": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "リモコン": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "ドラマ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "富士山-ふじさん": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "吸う-すう": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "パレード": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "できる": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "終わる-おわる": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "お客さん-おきゃくさん": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "光る-ひかる": {
+      "correct": 8,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "重い-おもい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ラジオ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "三匹-さんびき": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "診察室-しんさつしつ": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": -16
+    },
+    "こちら": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "カラオケ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "開く-あく": {
+      "correct": 8,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "疲れる-つかれる": {
+      "correct": 9,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "大学-だいがく": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "出かける-でかける": {
+      "correct": 12,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "半-はん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "知る-しる": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "余り-あまり": {
+      "correct": 2,
+      "wrong": 5
+    },
+    "レディース": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "キッチン": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "エスクレーター-エスカレーター": {
+      "correct": 1,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "着る-きる": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "周る-まわる": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "スーパー": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "初めて-はじめて": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "周り-まわり": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "妹さん-いもうとさん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "マンゴー": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "帽子-ぼうし": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "スポーツ": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "読む-よむ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "する": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "週末-しゅうまつ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "汚い-きたない": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "浴びる-あびる": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "優しい-やさしい": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "テニス": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "書く-かく": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "と言います-といいます": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "豆乳-とうにゅう": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ところ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "引っ越す-ひっこす": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "本当に-ほんとうに": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "本屋-ほんや": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "席-せき": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ホーム": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "楽しい-たのしい": {
+      "correct": 7,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ブラウス": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "アニソン": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "並ぶ-ならぶ": {
+      "correct": 11,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "ボロボロ": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "パン": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ある": {
+      "correct": 5,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "予約する-よやくする": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "冷蔵庫-れいぞうこ": {
+      "correct": 2,
+      "wrong": 10
+    },
+    "イギリス": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "廿日-はつか": {
+      "correct": 2,
+      "wrong": 10
+    },
+    "ダンス": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "野菜-やさい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "勉強する-べんきょうする": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "キーボード": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "八匹-はっぴき": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "専攻-せんこう": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "仕事-しごと": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ライオン": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "広い-ひろい": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "賑やか-にぎやか": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "予定-よてい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "良い-よい": {
+      "correct": 5,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "ネックレス": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "走る-はしる": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "寮-りょう": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "かかる": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "チェックイン": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "四年生-よねんせい": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "スムージー": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ニューヨーク": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "今から-いまから": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "鳥-とり": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "後ろ-うしろ": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "暑い-あつい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "出口-でぐち": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "急ぐ-いそぐ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "豚カツ-とんかつ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "言う-いう": {
+      "correct": 5,
+      "wrong": 1
+    },
+    "パンダ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "別-べつ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "冷たい-つめたい": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "コーヒーメーカー": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "欲する-ほっする": {
+      "correct": 3,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "バスケットボール": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ジーンズ": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ツアー": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "学ぶ-まなぶ": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "渡る-わたる": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "泳ぐ-およぐ": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "森-もり": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "帰る-かえる": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "ドイツ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "太鼓-たいこ": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "コーチ": {
+      "correct": 3,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "具合が悪い-ぐあいがわるい": {
+      "correct": 2,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "六日-むいか": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "屋台-やたい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "六つ-むっつ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "天麩羅-てんぷら": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "イルミネーション": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "牛乳-ぎゅうにゅう": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ジュース": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "コーラ": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "十分-じゅっぷん": {
+      "correct": 3,
+      "wrong": 6,
+      "weight_fix": 0
+    },
+    "ホットドッグ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ケーブル": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "安い-やすい": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "台湾-たいわん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ゆっくりする": {
+      "correct": 4,
+      "wrong": 3,
+      "weight_fix": 0
+    },
+    "沖縄-おきなわ": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "五日-いつか": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "お皿-おさら": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "日-ひ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "兔-うさぎ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "サークル": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "食物-たべもの": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "寒い-さむい": {
+      "correct": 6,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "紹介する-しょうかいする": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "座る-すわる": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "始まる-はじまる": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "熱-ねつ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "字-じ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ステーキ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "音楽-おんがく": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "咲く-さく": {
+      "correct": 7,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "まだ": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "送る-おくる": {
+      "correct": 12,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "人参-にんじん": {
+      "correct": 2,
+      "wrong": 2
+    },
+    "七日-なのか": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "デパート": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "エアコン": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "九月-くがつ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "鍵-かぎ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "塩-しお": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "カフェ": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "どんな": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "改札-かいさつ": {
+      "correct": 3,
+      "wrong": 5
+    },
+    "幾つ-いくつ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "サッカー": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "安全-あんぜん": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "三分-さんぷん": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "出る-でる": {
+      "correct": 7,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "ホラー": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "いつも": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ベトナム": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "高い-たかい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "可愛い-かわいい": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "歌う-うたう": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "マスク": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "夫-おっと": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "コンビニ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ノンフィクション": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ボランテイア": {
+      "correct": 3,
+      "wrong": 12,
+      "weight_fix": 0
+    },
+    "チームメイト": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "医者-いしゃ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "忙しい-いそがしい": {
+      "correct": 8,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "注文する-ちゅうもんする": {
+      "correct": 5,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ケーキ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "木-き": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "マグネット": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "電話する-でんわする": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "クルーズ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ジム": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "妻-つま": {
+      "correct": 1,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "ビール": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "歌舞伎-かぶき": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "お兄さん-おにいさん": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ビーフシチュー": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "遅れる-おくれる": {
+      "correct": 10,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "掃除機-そうじき": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "六分-ろっぷん": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "綺麗-きれい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "海亀-うみがめ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "猫-ねこ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "財布-さいふ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "着く-つく": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "ココア": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ください": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "涼しい-すずしい": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "払う-はらう": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "撫でる-なでる": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "御家族-ごかぞく": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "遊ぶ-あそぶ": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "クッキー": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "スペインご-スペイン語": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "コンセント": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "フランス": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "後-あと": {
+      "correct": 3,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "地下-ちか": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ギフトショップ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "脱ぐ-ぬぐ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "今晩-こんばん": {
+      "correct": 1,
+      "wrong": 2
+    },
+    "どの": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "ふわふわ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "兄-あに": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ナイフ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "パーカー": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "風邪を引く-かぜをひく": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ネクタイ": {
+      "correct": 3,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "花火-はなび": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "暇-ひま": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "誕生日-たんじょうび": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "バター": {
+      "correct": 2,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "大きい-おおきい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "スープ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ぐらい": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "見つける-みつける": {
+      "correct": 14,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "探す-さがす": {
+      "correct": 4,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "甘い-あまい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "クレジットカード": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "パスポート": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "写真-しゃしん": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "お母さん-おかあさん": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "もうすぐ": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "景色-けしき": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "先週-せんしゅう": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "鞄-かばん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "城-しろ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "二日-ふつか": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "日本-にっぽん": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "救急車-きゅうきゅうしゃ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "モノレール": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "お子さん-おこさん": {
+      "correct": 2,
+      "wrong": 10
+    },
+    "母-はは": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "住む-すむ": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "隅-すみ": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "よく": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "前-まえ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "怒る-おこる": {
+      "correct": 6,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "焼きそば-やきそば": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "地下鉄-ちかてつ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "コート": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "アラーム": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ポップコーン": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "プリンター": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ハムスター": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "歳-さい": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ハンバーガー": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "弁当-べんとう": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "バドミントン": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "白い-しろい": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "塩っぱい-しょっぱい": {
+      "correct": 6,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "韓国-かんこく": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ターミナル": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "青い-あおい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "曇-くもり": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "待つ-まつ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "十日-とおか": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ポテトチップス": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "休む-やすむ": {
+      "correct": 5,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "季節-きせつ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "キャンパス": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "グレー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "一番-いちばん": {
+      "correct": 5,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "バス停-バスてい": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "一日-ついたち": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "電気屋-でんきや": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "定食-ていしょく": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "スケート": {
+      "correct": 1,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "元気-げんき": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "親切-しんせつ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "開ける-あける": {
+      "correct": 3,
+      "wrong": 5,
+      "weight_fix": 0
+    },
+    "ティッシュ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "苦い-にがい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "チョコレート": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "パイ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "レシート": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "温泉-おんせん": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "豚肉-ぶたにく": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "キーホルダー": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "コンテスト": {
+      "correct": 2,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "七月-しちがつ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "十四日-じゅうよっか": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "カメレオン": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "不味い-まずい": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "又明日-またあした": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "サーフィン": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "時間-じかん": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "食べる-たべる": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "御酒-おさけ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "会う-あう": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "メールする": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "祖父母-そふぼ": {
+      "correct": 1,
+      "wrong": 10
+    },
+    "ジャズ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "上-うえ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "部屋-へや": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "色々-いろいろ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "コミュニティーセンター": {
+      "correct": 3,
+      "wrong": 11,
+      "weight_fix": -22
+    },
+    "コメディ": {
+      "correct": 3,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "会社-かいしゃ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "テスト": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "現金-げんきん": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ゲーミング": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "ネットで": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "話す-はなす": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "マウス": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "島-しま": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "左-ひだり": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "休み-やすみ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "聞く-きく": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "カウントダウン": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "インチ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "階段-かいだん": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "家賃-やちん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "港-みなと": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "楽しみ-たのしみ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "踊る-おどる": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "うち": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "うどん": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "同僚-どうりょう": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "建物-たてもの": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "ピザ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "ブランケット": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "質問-しつもん": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "履く-はく": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "一分-いっぷん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "菌-きのこ": {
+      "correct": 4,
+      "wrong": 5,
+      "weight_fix": 0
+    },
+    "緑-みどり": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "寝坊する-ねぼうする": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "長い-ながい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "又-また": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "駅員-えきいん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "魚-さかな": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": -2
+    },
+    "軽い-かるい": {
+      "correct": 5,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ミステリー": {
+      "correct": 3,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "でも": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "トマト": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "七つ-ななつ": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "御風呂-おふろ": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "暖房-だんぼう": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 1
+    },
+    "学生-がくせい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "買う-かう": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "山羊-やぎ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "数学-すうがく": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "神社-じんじゃ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "大家-おおや": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "お父さん-おとうさん": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "新しい-あたらしい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "試合-しあい": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ブログ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "秋-あき": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "乗り換え": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "鼻-はな": {
+      "correct": 1,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "動物園-どうぶつえん": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "宿題-しゅくだい": {
+      "correct": 7,
+      "wrong": 10,
+      "weight_fix": -16
+    },
+    "いる": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ぬいぐるみ": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ハンドジェル": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "御飯-ごはん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "馬鈴薯-じゃがいも": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "夏-なつ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "インスタント": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "スタッフ": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "美術館-びじゅつかん": {
+      "correct": 2,
+      "wrong": 5,
+      "weight_fix": 0
+    },
+    "オリエンテーション": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "娘-むすめ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "素敵-すてき": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "これから": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "恋愛-れんあい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "アレルギー": {
+      "correct": 2,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "棚-たな": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アイスクリーム": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "リビング": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "赤い-あかい": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "から": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "四月-しがつ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "傘-かさ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "じゃあ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "習う-ならう": {
+      "correct": 6,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "もう": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "料理-りょうり": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "九人-くにん": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "エンジニア": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "アクセサリ": {
+      "correct": 3,
+      "wrong": 12,
+      "weight_fix": 0
+    },
+    "新幹線-しんかんせん": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "電話番号-でんわばんごう": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "先月-せんげつ": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "近い-ちかい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "フィリピン": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "キャンセルする": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "クライアント": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ロック": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "大丈夫-だいじょぶ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "ゴミ箱-ゴミばこ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "来る-くる": {
+      "correct": 14,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "日本人-にほんじん": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "いらっしゃい": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "八つ-やっつ": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "お菓子-おかし": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "六百-ろっぴゃく": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "出身-しゅっしん": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "まで": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "必ず-かならず": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "ちょっと": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "肉-にく": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ノート": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "靴下-くつした": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "締切-しめきり": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "とても": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "入口-いりぐち": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ソース": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "予約-よやく": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "池-いけ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "蕎麦-そば": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "窓-まど": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "何-なん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アーティスト": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "一週間-いっしゅうかん": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "ヨーグルト": {
+      "correct": 4,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "ハロウィン": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "皆-みな": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "隣-となり": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "キラキラ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "お姉さん-おねえさん": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "毎週-まいしゅう": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "御祭-おまつり": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "プレゼント": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "一人で-ひとりで": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "頑張る-がんばる": {
+      "correct": 6,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "クリスマス": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "四つ-よっつ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "弟さん-おとうとさん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "後で-あとで": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "綿飴-わたあめ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "町-まち": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "車-くるま": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ジャケット": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "何も-なにも": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": -17
+    },
+    "ファーストフード": {
+      "correct": 2,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "駅-えき": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ミーティング": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ワイン": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "プロテインバー": {
+      "correct": 1,
+      "wrong": 10
+    },
+    "彼女-かのじょ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "乗る-のる": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "セール": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ええと": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "かっこいい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "たくさん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "レストラン": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "晴れ-はれ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "奥-おく": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "味噌汁-みそしる": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "スカート": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "タクシー": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "水族館-すいぞくかん": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "グッズ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "プレゼン": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "零-れい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "御茶-おちゃ": {
+      "correct": 1,
+      "wrong": 5
+    },
+    "紫-むらさき": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "午後-ごご": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "次-つぎ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "薬-くすり": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "幾ら-いくら": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "パズル": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "サラダ": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "最後-さいご": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "スプーン": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "終点-しゅうてん": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ワイヤレス": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ヨガ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "百円ショップ-ひゃくえんショップ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "昨日-きのう": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ショッピングセンター": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "遅い-おそい": {
+      "correct": 6,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ドア": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "テレビ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "ポップス": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "友達-ともだち": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "古い-ふるい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "真(ん)中-ま(ん)なか": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "まあまあ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "切符-きっぷ": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "お粥-おかゆ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "来月-らいげつ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "途中で-とちゅうで": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "先ず-まず": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "刺身-さしみ": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "御手洗-おてあらい": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "蜜柑-みかん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "玉葱-たまねぎ": {
+      "correct": 1,
+      "wrong": 5
+    },
+    "リゾート": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ビタミン": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "春-はる": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "オフィス": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "空港-くうこう": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "デザート": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "結構-けっこう": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ロビー": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "起きる-おきる": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "よろしくお願いします-よろしくおねがいします": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "(大)好き-(だい)すき": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "月、火、水、木、金、土、日曜日-げつ、か、すい、もく、きん、ど、にちようび": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "メンズ": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "美味しい-おいしい": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "姉-あね": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "Tシャツ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "従兄弟-いとこ": {
+      "correct": 1,
+      "wrong": 10
+    },
+    "調べる-しらべる": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "チョコバナナ": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "どのぐらい": {
+      "correct": 2,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "今日-きょう": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "湖-みずうみ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "お洒落-おしゃれ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "四日-よっか": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ベッド": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "雑誌-ざっし": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "授業-じゅぎょう": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "公園-こうえん": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "紅茶-こうちゃ": {
+      "correct": 6,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "八日-ようか": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "イベント": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "真面目-まじめ": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "ミニゴルフ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "冬-ふゆ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "事故-じこ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ドレス": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "茶碗-ちゃわん": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "黒胡椒-くろこしょう": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": -11
+    },
+    "スーツ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "イルカ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "警察-けいさつ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "スパ": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "タコ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "英語-えいご": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "レッスン": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "時々-ときどき": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "病院-びょういん": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "図書館-としょかん": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "S、M、Lサイズ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "辺り-あたり": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "店-みせ": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "何年生-なんねんせい": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "窓側-まどがわ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "引き出し-ひきだし": {
+      "correct": 2,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "スキー": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "七時(間)-しちじ(かん)": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "オレンジ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "口-ぐち": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "新鮮-しんせん": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "アニメ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "空手-からて": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "右-みぎ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "いい": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "スノボ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "電池-でんち": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "〇-ぜろ": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "レジ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "家-いえ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "四人-よにん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "一匹-いっぴき": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "タオル": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "二人-ふたり": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "弁護士-べんごし": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "バー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "一つ-ひとつ": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "プロジェクト": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "レビュー": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ソウル": {
+      "correct": 7,
+      "wrong": 10,
+      "weight_fix": -11
+    },
+    "醤油-しょうゆ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "何時-なんじ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "いつ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "インドネシア": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "何日間-なんにちかん": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "学校-がっこう": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ファンタジー": {
+      "correct": 2,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "花-はな": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "中国-ちゅうごく": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "早く-はやく": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "マフラー": {
+      "correct": 5,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "ポイントカード": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ベンチ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "少し-すこし": {
+      "correct": 1,
+      "wrong": 5
+    },
+    "一日中-いちにちじゅう": {
+      "correct": 2,
+      "wrong": 12,
+      "weight_fix": 0
+    },
+    "パーティー": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "サンドイッチ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "パスワード": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "人気-にんき": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "海外-かいがい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "赤ちゃん-あかちゃん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ストロー": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "オーストラリア": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "一階-いっかい": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "パフォーマンス": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "水泳-すいえい": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "俳優-はいゆう": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "同じ-おなじ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "卵-たまご": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "駐車場-ちゅうしゃじょう": {
+      "correct": 2,
+      "wrong": 10
+    },
+    "眠い-ねむい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "九つ-ここのつ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "セーター": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "バレーボール": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "全然-ぜんぜん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "鴨-かも": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "食べ放題-たべほうだい": {
+      "correct": 3,
+      "wrong": 10
+    },
+    "自販機-じはんき": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "漫画-まんが": {
+      "correct": 2,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "十階-じゅっかい": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "牛肉-ぎゅうにく": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "下-した": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "抹茶-まっちゃ": {
+      "correct": 5,
+      "wrong": 5,
+      "weight_fix": -5
+    },
+    "天気-てんき": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "六階-ろっかい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "有名-ゆうめい": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ビジネス": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "九時(間)-くじ(かん)": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "大会-たいかい": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ちゃんと": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "アパート": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "デート": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アルバム": {
+      "correct": 1,
+      "wrong": 10
+    },
+    "飛行機-ひこうき": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "全部で-ぜんぶで": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "野球-やきゅう": {
+      "correct": 1,
+      "wrong": 5,
+      "weight_fix": 0
+    },
+    "福岡-ふくおか": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "パスタ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "トロント": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "フライドポテト": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "都市-とし": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ピンク": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "近く-ちかく": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "トースト": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "プール": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "電子レンジ-でんしレンジ": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "牛丼-ぎゅうどん": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "明るい-あかるい": {
+      "correct": 14,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "目-め": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "両親-りょうしん": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ブロッコリー": {
+      "correct": 6,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "映画館-えいがかん": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "物-もの": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "無料-むりょう": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "昼休み-ひるやすみ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "電車-でんしゃ": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "八階-はちかい": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "練習-れんしゅう": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "御土産-おみやげ": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "八千-はっせん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "文化-ぶんか": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "猿-さる": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "三日-みっか": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "六匹-ろっぴき": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ドーナツ": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "言語-げんご": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "静か-しずか": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "三千-さんぜん": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "八百-はっぴゃく": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "北海道-ほっかいどう": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "フライドチキン": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "パイナップル": {
+      "correct": 3,
+      "wrong": 10,
+      "weight_fix": -11
+    },
+    "八分-はっぷん": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "もっと": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "十-とお": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "息子-むすこ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "籠-かご": {
+      "correct": 1,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "二十四日-にじゅうよっか": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "五つ-いつつ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "値段-ねだん": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "どうやって": {
+      "correct": 4,
+      "wrong": 10,
+      "weight_fix": -13
+    },
+    "西瓜-すいか": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "遅くまで-おそくまで": {
+      "correct": 2,
+      "wrong": 11,
+      "weight_fix": 0
+    },
+    "お握り-おにぎり": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "多分-たぶん": {
+      "correct": 5,
+      "wrong": 5,
+      "weight_fix": 0
+    },
+    "果物-くだもの": {
+      "correct": 2,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "カップ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "コンサート": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "先生-せんせい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "スマホ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "彼氏-かれし": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "犬-いぬ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "山-やま": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "三百-さんびゃく": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "箸-はし": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "スキル": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "何時間-なんじかん": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "絵-え": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "受付-うけつけ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "カナダ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "畳-たたみ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "アナウンス": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "去年-きょねん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "立派-りっぱ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "水着-みずぎ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "今週-こんしゅう": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "林檎-りんご": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "百-ひゃく": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "どう": {
+      "correct": 1,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "買い物-かいもの": {
+      "correct": 1,
+      "wrong": 10,
+      "weight_fix": 0
+    },
+    "フェンス": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "モニター": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "三つ-みっつ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "教室-きょうしつ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "どこ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "グラム": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "机-つくえ": {
+      "correct": 1,
+      "wrong": 10
+    },
+    "どうしましょうか": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "道-みち": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "フォーク": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "家事-かじ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "靴-くつ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アイスコーヒー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "二つ-ふたつ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "御両親-ごりょうしん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "旅行-りょこう": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "砂糖-さとう": {
+      "correct": 3,
+      "wrong": 5,
+      "weight_fix": 0
+    },
+    "広場-ひろば": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "今夜-こんや": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "今度-こんど": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "テーブル": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "監督-かんとく": {
+      "correct": 2,
+      "wrong": 10
+    },
+    "一緒に-いっしょに": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "足-あし": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "脚-あし": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "便利-べんり": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "エレベーター": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "カラフル": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "地図-ちず": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "子供-こども": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "準備する-じゅんびする": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "オーガニック": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "屋上-おくじょう": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "広告-こうこく": {
+      "correct": 0,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "変-へん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "いただきます": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "手紙-てがみ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "柔らかい-やわらかい": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "温い-ぬるい": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "カーペット": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "暫く-しばらく": {
+      "correct": 2,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "遣る-やる": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "着替える-きがえる": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "泣く-なく": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "時-とき": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "焼鳥-やきとり": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "運転する-うんてんする": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "今回-こんかい": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "運動する-うんどうする": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "スピーチ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "アプリ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "歯磨き粉-はみがきこ": {
+      "correct": 1,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "おはようございます": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "転ぶ-ころぶ": {
+      "correct": 2,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "混む-こむ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "グループで": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "色-いろ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ロッカールーム": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "サングラス": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "SNS": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "壁-かべ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "問題-もんだい": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "今月-こんげつ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "貼る-はる": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "呼ぶ-よぶ": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "喜ぶ-よろこぶ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "お大事に-おだいじに": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "分かる-わかる": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ダサい": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ヨーロッパ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "残業する-ざんぎょうする": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "手-て": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "詰まらない-つまらない": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ジョギング": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "薄い-うすい": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "きつい": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "櫛-くし": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "荷物-にもつ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "受ける-うける": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "美しい-うつくしい": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "痛い-いたい": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "旦那さん-だんなさん": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "持つ-もつ": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "喧嘩する-けんかする": {
+      "correct": 4,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "おととい": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "カーテン": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "選ぶ-えらぶ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "苦手-にがて": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "日焼け止め-ひやけどめ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "始める-はじめる": {
+      "correct": 2,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "落とす-おとす": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "間-あいだ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "クラスメイト": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "日陰-ひかげ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "祖母-そぼ": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "似合う-にあう": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "結婚式-けっこんしき": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "テープ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "どこか": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "シャワー": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "連絡する-れんらくする": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "原因-げんいん": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "卓球-たっきゅう": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "デオドラント": {
+      "correct": 0,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "残念-ざんねん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "シャトルバス": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "返品する-へんぴんする": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "絆創膏-ばんそうこう": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "凄い-すごい": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "貰う-もらう": {
+      "correct": 5,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "チキン": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "キログラム": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "石鹸-せっけん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "酷い-ひどい": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "サイト": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "マネージャー": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "最悪-さいあく": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "治る-なおる": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "カメラ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "入れる-いれる": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "交換する-こうかんする": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "家具-かぐ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "どうしましたか": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "別れる-わかれる": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "感動する-かんどうする": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "腕-うで": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "居酒屋-いざかや": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "だけど": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ゴキブリ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "弟-おとうと": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "塗る-ぬる": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "歌手-かしゅ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "厳しい-きびしい": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "二十歳-はたち": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "シリアル": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "今学期-こんがっき": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "一日間-いちにちかん": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "絵本-えほん": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "得意-とくい": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "打つ-うつ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "空っぽ-からっぽ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "バックパック": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "勝つ-かつ": {
+      "correct": 0,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "演技-えんぎ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ベジタリアン": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "捨てる-すてる": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "選手-せんしゅ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "お疲れ様でした-おつかれさまでした": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "場所-ばしょ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "生物学-せいぶつがく": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "住所-じゅうしょ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ソファ": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "遊園地-ゆうえんち": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "何人-なんにん": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "十歳-じゅっさい": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "悪い-わるい": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "プログラミング": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "焼く-やく": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "そうですね": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "メイン": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ゆか": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "離れる-はなれる": {
+      "correct": 1,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "低い-ひくい": {
+      "correct": 1,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "やった": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "要る-いる": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "トイレ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "奥さん-おくさん": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "毎年-まいとし": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "首-くび": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "カジュアル": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "量る-はかる": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "マンション": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "上げる-あげる": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "べたべた-ベタベタ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "挨拶する-あいさつする": {
+      "correct": 4,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "買い物リスト-かいものリスト": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "切手-きって": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "下着-したぎ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "違う-ちがう": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "殆ど-ほとんど": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "プリントする": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "レモン": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "親戚-しんせき": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "短い-みじかい": {
+      "correct": 1,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "門-もん": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "けど": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ギフトカード": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "柄-から": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "確認する-かくにんする": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "シェフ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "新婦-しんぷ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "スリッパ": {
+      "correct": 0,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "飲み物-のみもの": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "是非-ぜひ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "御菜-おかず": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "会場-かいじょう": {
+      "correct": 4,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "小麦粉-こむぎこ": {
+      "correct": 0,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "だけ": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "ブーツ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "商品-しょうひん": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ゲスト": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "御金-おかね": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "他-ほか": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "腕時計-うでどけい": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "タスク": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ワンピース": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "薬局-やっきょく": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "メディア": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ズボン": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "妹-いもうと": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "八歳-はっさい": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "メニュー": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ハンカチ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "クリニック": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "かき氷-かきごおり": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "頭-あたま": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "お化け屋敷-おばけやしき": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "きっと": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "大事-だいじ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "今年-ことし": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "オフィスアワー": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "一応-いちおう": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "祖父-そふ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "手作り-てづくり": {
+      "correct": 0,
+      "wrong": 2,
+      "weight_fix": 0
+    },
+    "硬い-かたい": {
+      "correct": 3,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "留学生-りゅうがくせい": {
+      "correct": 2,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "シャンプー": {
+      "correct": 3,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ストレス": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "歯ブラシ-はブラシ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "指環-ゆびわ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "玄関-げんかん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ラベル": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "郵便局-ゆうびんきょく": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "箱-はこ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "サンダル": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "シーン": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "革-かわ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "傷-きず": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "姪-めい": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "パートナー": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "よ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "スケジュール": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "自転車-じてんしゃ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "一歳-いっさい": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "新郎-しんろう": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "高校-こうこう": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "複雑-ふくざつ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "教科書-きょうかしょ": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "コンディショナー": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "零時-れいじ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "方法-ほうほう": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ペット": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "列-れつ": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "がおすすめです": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "最高-さいこう": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ダイニング": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "雰囲気-ふんいき": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "花瓶-かびん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "どうしよう": {
+      "correct": 1,
+      "wrong": 1,
+      "weight_fix": 0
+    },
+    "最近-さいきん": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "東-ひがし": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "ドラッグストア": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "甥-おい": {
+      "correct": 2,
+      "wrong": 0,
+      "weight_fix": 0
+    },
+    "人形-にんぎょう": {
+      "correct": 1,
+      "wrong": 0,
+      "weight_fix": 0
+    }
+  },
+  "favorites": {
+    "アメリカ": {
+      "answered": true
+    },
+    "鍋-なべ": {
+      "answered": false
+    },
+    "父-ちち": {
+      "answered": false
+    },
+    "耳-みみ": {
+      "answered": false
+    },
+    "私達-わたしたち": {
+      "answered": false
+    },
+    "健康的-けんこうてき": {
+      "answered": true
+    },
+    "フィクション": {
+      "answered": true
+    },
+    "チーズ": {
+      "answered": false
+    },
+    "レシピ": {
+      "answered": false
+    },
+    "来週-らいしゅう": {
+      "answered": false
+    },
+    "頃-ごろ": {
+      "answered": true
+    },
+    "パソコン": {
+      "answered": false
+    },
+    "カレー": {
+      "answered": true
+    },
+    "ペン": {
+      "answered": false
+    },
+    "兄弟-きょうだい": {
+      "answered": false
+    },
+    "ポストカード": {
+      "answered": false
+    },
+    "一人-ひとり": {
+      "answered": false
+    },
+    "村-むら": {
+      "answered": false
+    },
+    "ロブスター": {
+      "answered": true
+    },
+    "ポスター": {
+      "answered": false
+    },
+    "餅-もち": {
+      "answered": false
+    },
+    "カプチーノ": {
+      "answered": false
+    },
+    "雪-ゆき": {
+      "answered": false
+    },
+    "雨-あめ": {
+      "answered": false
+    },
+    "服-ふく": {
+      "answered": true
+    },
+    "家族-かぞく": {
+      "answered": false
+    },
+    "布団-ふとん": {
+      "answered": false
+    },
+    "椅子-いす": {
+      "answered": false
+    },
+    "豆腐-とうふ": {
+      "answered": false
+    },
+    "パンケーキ": {
+      "answered": false
+    },
+    "スピーカー": {
+      "answered": false
+    },
+    "手袋-てぶくろ": {
+      "answered": false
+    },
+    "レジ袋-レジぶくろ": {
+      "answered": false
+    },
+    "スーツケース": {
+      "answered": false
+    },
+    "話-はなし": {
+      "answered": false
+    },
+    "麒麟-きりん": {
+      "answered": false
+    },
+    "店員-てんいん": {
+      "answered": false
+    },
+    "ブラジル": {
+      "answered": false
+    },
+    "記事-きじ": {
+      "answered": true
+    },
+    "アクション": {
+      "answered": false
+    },
+    "何匹-なんびき": {
+      "answered": true
+    },
+    "本棚-はんだな": {
+      "answered": false
+    },
+    "人-ひと": {
+      "answered": false
+    },
+    "クローゼット": {
+      "answered": false
+    },
+    "コーナー": {
+      "answered": false
+    },
+    "外-そと": {
+      "answered": false
+    },
+    "ニュース": {
+      "answered": false
+    },
+    "お名前は-おなまえは": {
+      "answered": false
+    },
+    "バレエ": {
+      "answered": false
+    },
+    "バンド": {
+      "answered": false
+    },
+    "大晦日-おおみそか": {
+      "answered": false
+    },
+    "ステージ": {
+      "answered": false
+    },
+    "黒い-くろい": {
+      "answered": true
+    },
+    "ボードゲーム": {
+      "answered": false
+    },
+    "水-みず": {
+      "answered": false
+    },
+    "苺-いちご": {
+      "answered": true
+    },
+    "食堂-しょくどう": {
+      "answered": false
+    },
+    "九日-ここのか": {
+      "answered": false
+    },
+    "リモコン": {
+      "answered": false
+    },
+    "ドラマ": {
+      "answered": true
+    },
+    "富士山-ふじさん": {
+      "answered": false
+    },
+    "パレード": {
+      "answered": true
+    },
+    "お客さん-おきゃくさん": {
+      "answered": false
+    },
+    "ラジオ": {
+      "answered": false
+    },
+    "カラオケ": {
+      "answered": false
+    },
+    "半-はん": {
+      "answered": true
+    },
+    "レディース": {
+      "answered": true
+    },
+    "スーパー": {
+      "answered": false
+    },
+    "初めて-はじめて": {
+      "answered": false
+    },
+    "周り-まわり": {
+      "answered": true
+    },
+    "妹さん-いもうとさん": {
+      "answered": false
+    },
+    "マンゴー": {
+      "answered": false
+    },
+    "スポーツ": {
+      "answered": true
+    },
+    "週末-しゅうまつ": {
+      "answered": false
+    },
+    "浴びる-あびる": {
+      "answered": true
+    },
+    "テニス": {
+      "answered": true
+    },
+    "と言います-といいます": {
+      "answered": true
+    },
+    "ところ": {
+      "answered": false
+    },
+    "席-せき": {
+      "answered": true
+    },
+    "アニソン": {
+      "answered": true
+    },
+    "パン": {
+      "answered": true
+    },
+    "イギリス": {
+      "answered": false
+    },
+    "ダンス": {
+      "answered": false
+    },
+    "勉強する-べんきょうする": {
+      "answered": true
+    },
+    "八匹-はっぴき": {
+      "answered": false
+    },
+    "仕事-しごと": {
+      "answered": false
+    },
+    "ライオン": {
+      "answered": false
+    },
+    "予定-よてい": {
+      "answered": true
+    },
+    "ネックレス": {
+      "answered": false
+    },
+    "寮-りょう": {
+      "answered": true
+    },
+    "チェックイン": {
+      "answered": true
+    },
+    "スムージー": {
+      "answered": false
+    },
+    "ニューヨーク": {
+      "answered": false
+    },
+    "今から-いまから": {
+      "answered": false
+    },
+    "鳥-とり": {
+      "answered": false
+    },
+    "暑い-あつい": {
+      "answered": false
+    },
+    "出口-でぐち": {
+      "answered": false
+    },
+    "豚カツ-とんかつ": {
+      "answered": false
+    },
+    "パンダ": {
+      "answered": true
+    },
+    "別-べつ": {
+      "answered": true
+    },
+    "コーヒーメーカー": {
+      "answered": false
+    },
+    "欲する-ほっする": {
+      "answered": true
+    },
+    "ジーンズ": {
+      "answered": true
+    },
+    "ツアー": {
+      "answered": false
+    },
+    "森-もり": {
+      "answered": true
+    },
+    "ドイツ": {
+      "answered": true
+    },
+    "屋台-やたい": {
+      "answered": true
+    },
+    "六つ-むっつ": {
+      "answered": false
+    },
+    "イルミネーション": {
+      "answered": false
+    },
+    "ジュース": {
+      "answered": true
+    },
+    "コーラ": {
+      "answered": false
+    },
+    "ホットドッグ": {
+      "answered": true
+    },
+    "ケーブル": {
+      "answered": false
+    },
+    "台湾-たいわん": {
+      "answered": true
+    },
+    "五日-いつか": {
+      "answered": false
+    },
+    "日-ひ": {
+      "answered": false
+    },
+    "兔-うさぎ": {
+      "answered": true
+    },
+    "食物-たべもの": {
+      "answered": true
+    },
+    "熱-ねつ": {
+      "answered": true
+    },
+    "ステーキ": {
+      "answered": false
+    },
+    "音楽-おんがく": {
+      "answered": false
+    },
+    "エアコン": {
+      "answered": false
+    },
+    "鍵-かぎ": {
+      "answered": false
+    },
+    "塩-しお": {
+      "answered": false
+    },
+    "幾つ-いくつ": {
+      "answered": false
+    },
+    "サッカー": {
+      "answered": false
+    },
+    "三分-さんぷん": {
+      "answered": true
+    },
+    "いつも": {
+      "answered": true
+    },
+    "マスク": {
+      "answered": false
+    },
+    "コンビニ": {
+      "answered": false
+    },
+    "ノンフィクション": {
+      "answered": false
+    },
+    "チームメイト": {
+      "answered": false
+    },
+    "医者-いしゃ": {
+      "answered": false
+    },
+    "ケーキ": {
+      "answered": false
+    },
+    "木-き": {
+      "answered": false
+    },
+    "マグネット": {
+      "answered": true
+    },
+    "クルーズ": {
+      "answered": false
+    },
+    "ビール": {
+      "answered": true
+    },
+    "歌舞伎-かぶき": {
+      "answered": false
+    },
+    "お兄さん-おにいさん": {
+      "answered": false
+    },
+    "ビーフシチュー": {
+      "answered": false
+    },
+    "掃除機-そうじき": {
+      "answered": true
+    },
+    "六分-ろっぷん": {
+      "answered": false
+    },
+    "綺麗-きれい": {
+      "answered": true
+    },
+    "海亀-うみがめ": {
+      "answered": false
+    },
+    "猫-ねこ": {
+      "answered": true
+    },
+    "ココア": {
+      "answered": true
+    },
+    "ください": {
+      "answered": false
+    },
+    "御家族-ごかぞく": {
+      "answered": false
+    },
+    "コンセント": {
+      "answered": true
+    },
+    "地下-ちか": {
+      "answered": true
+    },
+    "ギフトショップ": {
+      "answered": false
+    },
+    "今晩-こんばん": {
+      "answered": false
+    },
+    "ふわふわ": {
+      "answered": false
+    },
+    "兄-あに": {
+      "answered": false
+    },
+    "ナイフ": {
+      "answered": false
+    },
+    "風邪を引く-かぜをひく": {
+      "answered": true
+    },
+    "花火-はなび": {
+      "answered": false
+    },
+    "暇-ひま": {
+      "answered": false
+    },
+    "誕生日-たんじょうび": {
+      "answered": false
+    },
+    "バター": {
+      "answered": true
+    },
+    "大きい-おおきい": {
+      "answered": false
+    },
+    "スープ": {
+      "answered": false
+    },
+    "ぐらい": {
+      "answered": true
+    },
+    "クレジットカード": {
+      "answered": true
+    },
+    "パスポート": {
+      "answered": true
+    },
+    "お母さん-おかあさん": {
+      "answered": true
+    },
+    "景色-けしき": {
+      "answered": true
+    },
+    "鞄-かばん": {
+      "answered": false
+    },
+    "城-しろ": {
+      "answered": true
+    },
+    "二日-ふつか": {
+      "answered": false
+    },
+    "救急車-きゅうきゅうしゃ": {
+      "answered": false
+    },
+    "モノレール": {
+      "answered": false
+    },
+    "母-はは": {
+      "answered": false
+    },
+    "隅-すみ": {
+      "answered": false
+    },
+    "よく": {
+      "answered": true
+    },
+    "前-まえ": {
+      "answered": false
+    },
+    "地下鉄-ちかてつ": {
+      "answered": false
+    },
+    "アラーム": {
+      "answered": true
+    },
+    "ポップコーン": {
+      "answered": true
+    },
+    "プリンター": {
+      "answered": false
+    },
+    "ハムスター": {
+      "answered": true
+    },
+    "歳-さい": {
+      "answered": false
+    },
+    "ハンバーガー": {
+      "answered": false
+    },
+    "弁当-べんとう": {
+      "answered": true
+    },
+    "バドミントン": {
+      "answered": true
+    },
+    "韓国-かんこく": {
+      "answered": false
+    },
+    "ターミナル": {
+      "answered": false
+    },
+    "十日-とおか": {
+      "answered": false
+    },
+    "ポテトチップス": {
+      "answered": false
+    },
+    "季節-きせつ": {
+      "answered": false
+    },
+    "キャンパス": {
+      "answered": false
+    },
+    "グレー": {
+      "answered": false
+    },
+    "バス停-バスてい": {
+      "answered": false
+    },
+    "一日-ついたち": {
+      "answered": true
+    },
+    "電気屋-でんきや": {
+      "answered": false
+    },
+    "スケート": {
+      "answered": true
+    },
+    "元気-げんき": {
+      "answered": true
+    },
+    "親切-しんせつ": {
+      "answered": false
+    },
+    "ティッシュ": {
+      "answered": false
+    },
+    "苦い-にがい": {
+      "answered": false
+    },
+    "パイ": {
+      "answered": false
+    },
+    "レシート": {
+      "answered": true
+    },
+    "温泉-おんせん": {
+      "answered": false
+    },
+    "キーホルダー": {
+      "answered": false
+    },
+    "コンテスト": {
+      "answered": true
+    },
+    "七月-しちがつ": {
+      "answered": false
+    },
+    "十四日-じゅうよっか": {
+      "answered": false
+    },
+    "カメレオン": {
+      "answered": false
+    },
+    "又明日-またあした": {
+      "answered": false
+    },
+    "サーフィン": {
+      "answered": false
+    },
+    "食べる-たべる": {
+      "answered": false
+    },
+    "御酒-おさけ": {
+      "answered": true
+    },
+    "上-うえ": {
+      "answered": false
+    },
+    "部屋-へや": {
+      "answered": true
+    },
+    "色々-いろいろ": {
+      "answered": false
+    },
+    "会社-かいしゃ": {
+      "answered": true
+    },
+    "現金-げんきん": {
+      "answered": true
+    },
+    "ゲーミング": {
+      "answered": false
+    },
+    "ネットで": {
+      "answered": true
+    },
+    "マウス": {
+      "answered": false
+    },
+    "左-ひだり": {
+      "answered": false
+    },
+    "休み-やすみ": {
+      "answered": false
+    },
+    "階段-かいだん": {
+      "answered": false
+    },
+    "家賃-やちん": {
+      "answered": false
+    },
+    "楽しみ-たのしみ": {
+      "answered": true
+    },
+    "うち": {
+      "answered": false
+    },
+    "うどん": {
+      "answered": true
+    },
+    "ブランケット": {
+      "answered": false
+    },
+    "質問-しつもん": {
+      "answered": true
+    },
+    "履く-はく": {
+      "answered": false
+    },
+    "一分-いっぷん": {
+      "answered": false
+    },
+    "駅員-えきいん": {
+      "answered": false
+    },
+    "魚-さかな": {
+      "answered": false
+    },
+    "でも": {
+      "answered": false
+    },
+    "トマト": {
+      "answered": true
+    },
+    "学生-がくせい": {
+      "answered": false
+    },
+    "買う-かう": {
+      "answered": false
+    },
+    "山羊-やぎ": {
+      "answered": false
+    },
+    "神社-じんじゃ": {
+      "answered": false
+    },
+    "大家-おおや": {
+      "answered": true
+    },
+    "試合-しあい": {
+      "answered": true
+    },
+    "ブログ": {
+      "answered": true
+    },
+    "秋-あき": {
+      "answered": false
+    },
+    "動物園-どうぶつえん": {
+      "answered": false
+    },
+    "ハンドジェル": {
+      "answered": false
+    },
+    "御飯-ごはん": {
+      "answered": false
+    },
+    "夏-なつ": {
+      "answered": false
+    },
+    "娘-むすめ": {
+      "answered": false
+    },
+    "素敵-すてき": {
+      "answered": true
+    },
+    "これから": {
+      "answered": false
+    },
+    "棚-たな": {
+      "answered": false
+    },
+    "リビング": {
+      "answered": false
+    },
+    "赤い-あかい": {
+      "answered": false
+    },
+    "四月-しがつ": {
+      "answered": false
+    },
+    "傘-かさ": {
+      "answered": true
+    },
+    "もう": {
+      "answered": false
+    },
+    "料理-りょうり": {
+      "answered": false
+    },
+    "九人-くにん": {
+      "answered": false
+    },
+    "エンジニア": {
+      "answered": false
+    },
+    "電話番号-でんわばんごう": {
+      "answered": true
+    },
+    "フィリピン": {
+      "answered": false
+    },
+    "大丈夫-だいじょぶ": {
+      "answered": false
+    },
+    "ゴミ箱-ゴミばこ": {
+      "answered": false
+    },
+    "六百-ろっぴゃく": {
+      "answered": false
+    },
+    "まで": {
+      "answered": false
+    },
+    "肉-にく": {
+      "answered": true
+    },
+    "ノート": {
+      "answered": false
+    },
+    "とても": {
+      "answered": false
+    },
+    "入口-いりぐち": {
+      "answered": false
+    },
+    "ソース": {
+      "answered": false
+    },
+    "蕎麦-そば": {
+      "answered": false
+    },
+    "窓-まど": {
+      "answered": true
+    },
+    "何-なん": {
+      "answered": false
+    },
+    "アーティスト": {
+      "answered": false
+    },
+    "皆-みな": {
+      "answered": false
+    },
+    "隣-となり": {
+      "answered": true
+    },
+    "キラキラ": {
+      "answered": false
+    },
+    "お姉さん-おねえさん": {
+      "answered": true
+    },
+    "毎週-まいしゅう": {
+      "answered": false
+    },
+    "一人で-ひとりで": {
+      "answered": false
+    },
+    "クリスマス": {
+      "answered": false
+    },
+    "四つ-よっつ": {
+      "answered": false
+    },
+    "弟さん-おとうとさん": {
+      "answered": false
+    },
+    "後で-あとで": {
+      "answered": false
+    },
+    "町-まち": {
+      "answered": false
+    },
+    "車-くるま": {
+      "answered": false
+    },
+    "ジャケット": {
+      "answered": false
+    },
+    "ファーストフード": {
+      "answered": true
+    },
+    "駅-えき": {
+      "answered": false
+    },
+    "ミーティング": {
+      "answered": true
+    },
+    "ワイン": {
+      "answered": false
+    },
+    "彼女-かのじょ": {
+      "answered": true
+    },
+    "かっこいい": {
+      "answered": false
+    },
+    "たくさん": {
+      "answered": false
+    },
+    "レストラン": {
+      "answered": false
+    },
+    "晴れ-はれ": {
+      "answered": false
+    },
+    "味噌汁-みそしる": {
+      "answered": false
+    },
+    "スカート": {
+      "answered": true
+    },
+    "タクシー": {
+      "answered": false
+    },
+    "水族館-すいぞくかん": {
+      "answered": false
+    },
+    "プレゼン": {
+      "answered": false
+    },
+    "零-れい": {
+      "answered": true
+    },
+    "紫-むらさき": {
+      "answered": false
+    },
+    "午後-ごご": {
+      "answered": false
+    },
+    "次-つぎ": {
+      "answered": false
+    },
+    "薬-くすり": {
+      "answered": false
+    },
+    "幾ら-いくら": {
+      "answered": false
+    },
+    "最後-さいご": {
+      "answered": false
+    },
+    "終点-しゅうてん": {
+      "answered": true
+    },
+    "ワイヤレス": {
+      "answered": true
+    },
+    "ヨガ": {
+      "answered": false
+    },
+    "百円ショップ-ひゃくえんショップ": {
+      "answered": true
+    },
+    "昨日-きのう": {
+      "answered": false
+    },
+    "ショッピングセンター": {
+      "answered": true
+    },
+    "ドア": {
+      "answered": true
+    },
+    "テレビ": {
+      "answered": false
+    },
+    "ポップス": {
+      "answered": false
+    },
+    "真(ん)中-ま(ん)なか": {
+      "answered": true
+    },
+    "来月-らいげつ": {
+      "answered": false
+    },
+    "先ず-まず": {
+      "answered": false
+    },
+    "御手洗-おてあらい": {
+      "answered": false
+    },
+    "蜜柑-みかん": {
+      "answered": false
+    },
+    "リゾート": {
+      "answered": true
+    },
+    "ビタミン": {
+      "answered": true
+    },
+    "空港-くうこう": {
+      "answered": false
+    },
+    "デザート": {
+      "answered": true
+    },
+    "結構-けっこう": {
+      "answered": false
+    },
+    "ロビー": {
+      "answered": true
+    },
+    "よろしくお願いします-よろしくおねがいします": {
+      "answered": false
+    },
+    "(大)好き-(だい)すき": {
+      "answered": false
+    },
+    "月、火、水、木、金、土、日曜日-げつ、か、すい、もく、きん、ど、にちようび": {
+      "answered": false
+    },
+    "メンズ": {
+      "answered": false
+    },
+    "姉-あね": {
+      "answered": false
+    },
+    "Tシャツ": {
+      "answered": true
+    },
+    "湖-みずうみ": {
+      "answered": true
+    },
+    "お洒落-おしゃれ": {
+      "answered": false
+    },
+    "四日-よっか": {
+      "answered": false
+    },
+    "ベッド": {
+      "answered": false
+    },
+    "雑誌-ざっし": {
+      "answered": false
+    },
+    "イベント": {
+      "answered": false
+    },
+    "ミニゴルフ": {
+      "answered": false
+    },
+    "冬-ふゆ": {
+      "answered": false
+    },
+    "事故-じこ": {
+      "answered": false
+    },
+    "ドレス": {
+      "answered": true
+    },
+    "スーツ": {
+      "answered": false
+    },
+    "イルカ": {
+      "answered": true
+    },
+    "警察-けいさつ": {
+      "answered": false
+    },
+    "タコ": {
+      "answered": false
+    },
+    "レッスン": {
+      "answered": false
+    },
+    "時々-ときどき": {
+      "answered": false
+    },
+    "病院-びょういん": {
+      "answered": true
+    },
+    "図書館-としょかん": {
+      "answered": true
+    },
+    "S、M、Lサイズ": {
+      "answered": false
+    },
+    "店-みせ": {
+      "answered": true
+    },
+    "何年生-なんねんせい": {
+      "answered": false
+    },
+    "窓側-まどがわ": {
+      "answered": false
+    },
+    "スキー": {
+      "answered": true
+    },
+    "七時(間)-しちじ(かん)": {
+      "answered": false
+    },
+    "オレンジ": {
+      "answered": false
+    },
+    "口-ぐち": {
+      "answered": false
+    },
+    "右-みぎ": {
+      "answered": true
+    },
+    "電池-でんち": {
+      "answered": false
+    },
+    "レジ": {
+      "answered": false
+    },
+    "家-いえ": {
+      "answered": false
+    },
+    "四人-よにん": {
+      "answered": false
+    },
+    "一匹-いっぴき": {
+      "answered": false
+    },
+    "二人-ふたり": {
+      "answered": false
+    },
+    "弁護士-べんごし": {
+      "answered": false
+    },
+    "バー": {
+      "answered": false
+    },
+    "プロジェクト": {
+      "answered": true
+    },
+    "レビュー": {
+      "answered": false
+    },
+    "醤油-しょうゆ": {
+      "answered": true
+    },
+    "何時-いつ": {
+      "answered": false
+    },
+    "インドネシア": {
+      "answered": false
+    },
+    "花-はな": {
+      "answered": false
+    },
+    "中国-ちゅうごく": {
+      "answered": false
+    },
+    "早く-はやく": {
+      "answered": false
+    },
+    "ポイントカード": {
+      "answered": false
+    },
+    "ベンチ": {
+      "answered": false
+    },
+    "サンドイッチ": {
+      "answered": false
+    },
+    "パスワード": {
+      "answered": true
+    },
+    "人気-にんき": {
+      "answered": true
+    },
+    "海外-かいがい": {
+      "answered": true
+    },
+    "赤ちゃん-あかちゃん": {
+      "answered": false
+    },
+    "オーストラリア": {
+      "answered": false
+    },
+    "一階-いっかい": {
+      "answered": false
+    },
+    "パフォーマンス": {
+      "answered": true
+    },
+    "水泳-すいえい": {
+      "answered": false
+    },
+    "俳優-はいゆう": {
+      "answered": false
+    },
+    "同じ-おなじ": {
+      "answered": false
+    },
+    "卵-たまご": {
+      "answered": true
+    },
+    "九つ-ここのつ": {
+      "answered": true
+    },
+    "セーター": {
+      "answered": false
+    },
+    "バレーボール": {
+      "answered": false
+    },
+    "全然-ぜんぜん": {
+      "answered": false
+    },
+    "鴨-かも": {
+      "answered": true
+    },
+    "十階-じゅっかい": {
+      "answered": false
+    },
+    "牛肉-ぎゅうにく": {
+      "answered": false
+    },
+    "下-した": {
+      "answered": false
+    },
+    "天気-てんき": {
+      "answered": true
+    },
+    "六階-ろっかい": {
+      "answered": false
+    },
+    "有名-ゆうめい": {
+      "answered": true
+    },
+    "ビジネス": {
+      "answered": true
+    },
+    "九時(間)-くじ(かん)": {
+      "answered": false
+    },
+    "大会-たいかい": {
+      "answered": false
+    },
+    "ちゃんと": {
+      "answered": false
+    },
+    "デート": {
+      "answered": false
+    },
+    "飛行機-ひこうき": {
+      "answered": true
+    },
+    "全部で-ぜんぶで": {
+      "answered": false
+    },
+    "パスタ": {
+      "answered": false
+    },
+    "トロント": {
+      "answered": false
+    },
+    "フライドポテト": {
+      "answered": false
+    },
+    "都市-とし": {
+      "answered": false
+    },
+    "ピンク": {
+      "answered": true
+    },
+    "トースト": {
+      "answered": false
+    },
+    "牛丼-ぎゅうどん": {
+      "answered": true
+    },
+    "目-め": {
+      "answered": true
+    },
+    "両親-りょうしん": {
+      "answered": false
+    },
+    "映画館-えいがかん": {
+      "answered": false
+    },
+    "物-もの": {
+      "answered": true
+    },
+    "無料-むりょう": {
+      "answered": false
+    },
+    "昼休み-ひるやすみ": {
+      "answered": false
+    },
+    "八階-はちかい": {
+      "answered": false
+    },
+    "八千-はっせん": {
+      "answered": true
+    },
+    "文化-ぶんか": {
+      "answered": false
+    },
+    "三日-みっか": {
+      "answered": false
+    },
+    "六匹-ろっぴき": {
+      "answered": false
+    },
+    "ドーナツ": {
+      "answered": true
+    },
+    "言語-げんご": {
+      "answered": false
+    },
+    "三千-さんぜん": {
+      "answered": true
+    },
+    "北海道-ほっかいどう": {
+      "answered": false
+    },
+    "フライドチキン": {
+      "answered": false
+    },
+    "もっと": {
+      "answered": false
+    },
+    "十-とお": {
+      "answered": true
+    },
+    "息子-むすこ": {
+      "answered": false
+    },
+    "二十四日-にじゅうよっか": {
+      "answered": false
+    },
+    "五つ-いつつ": {
+      "answered": true
+    },
+    "お握り-おにぎり": {
+      "answered": false
+    },
+    "カップ": {
+      "answered": true
+    },
+    "先生-せんせい": {
+      "answered": false
+    },
+    "スマホ": {
+      "answered": true
+    },
+    "彼氏-かれし": {
+      "answered": false
+    },
+    "犬-いぬ": {
+      "answered": false
+    },
+    "山-やま": {
+      "answered": true
+    },
+    "三百-さんびゃく": {
+      "answered": false
+    },
+    "箸-はし": {
+      "answered": false
+    },
+    "スキル": {
+      "answered": false
+    },
+    "何時間-なんじかん": {
+      "answered": false
+    },
+    "受付-うけつけ": {
+      "answered": false
+    },
+    "アナウンス": {
+      "answered": true
+    },
+    "去年-きょねん": {
+      "answered": false
+    },
+    "立派-りっぱ": {
+      "answered": false
+    },
+    "水着-みずぎ": {
+      "answered": false
+    },
+    "今週-こんしゅう": {
+      "answered": false
+    },
+    "林檎-りんご": {
+      "answered": true
+    },
+    "百-ひゃく": {
+      "answered": false
+    },
+    "フェンス": {
+      "answered": false
+    },
+    "モニター": {
+      "answered": true
+    },
+    "三つ-みっつ": {
+      "answered": true
+    },
+    "どこ": {
+      "answered": false
+    },
+    "グラム": {
+      "answered": false
+    },
+    "どうしましょうか": {
+      "answered": true
+    },
+    "道-みち": {
+      "answered": false
+    },
+    "フォーク": {
+      "answered": true
+    },
+    "家事-かじ": {
+      "answered": true
+    },
+    "靴-くつ": {
+      "answered": false
+    },
+    "アイスコーヒー": {
+      "answered": false
+    },
+    "二つ-ふたつ": {
+      "answered": false
+    },
+    "御両親-ごりょうしん": {
+      "answered": false
+    },
+    "旅行-りょこう": {
+      "answered": true
+    },
+    "広場-ひろば": {
+      "answered": true
+    },
+    "今夜-こんや": {
+      "answered": true
+    },
+    "今度-こんど": {
+      "answered": true
+    },
+    "テーブル": {
+      "answered": true
+    },
+    "一緒に-いっしょに": {
+      "answered": false
+    },
+    "足-あし": {
+      "answered": false
+    },
+    "脚-あし": {
+      "answered": false
+    },
+    "エレベーター": {
+      "answered": false
+    },
+    "カラフル": {
+      "answered": false
+    },
+    "子供-こども": {
+      "answered": true
+    },
+    "オーガニック": {
+      "answered": true
+    },
+    "屋上-おくじょう": {
+      "answered": false
+    },
+    "広告-こうこく": {
+      "answered": false
+    },
+    "変-へん": {
+      "answered": true
+    },
+    "いただきます": {
+      "answered": false
+    },
+    "手紙-てがみ": {
+      "answered": false
+    },
+    "温い-ぬるい": {
+      "answered": true
+    },
+    "カーペット": {
+      "answered": false
+    },
+    "暫く-しばらく": {
+      "answered": true
+    },
+    "遣る-やる": {
+      "answered": true
+    },
+    "着替える-きがえる": {
+      "answered": false
+    },
+    "泣く-なく": {
+      "answered": true
+    },
+    "時-とき": {
+      "answered": false
+    },
+    "焼鳥-やきとり": {
+      "answered": false
+    },
+    "運転する-うんてんする": {
+      "answered": true
+    },
+    "今回-こんかい": {
+      "answered": false
+    },
+    "運動する-うんどうする": {
+      "answered": false
+    },
+    "スピーチ": {
+      "answered": true
+    },
+    "アプリ": {
+      "answered": false
+    },
+    "歯磨き粉-はみがきこ": {
+      "answered": false
+    },
+    "おはようございます": {
+      "answered": true
+    },
+    "転ぶ-ころぶ": {
+      "answered": true
+    },
+    "混む-こむ": {
+      "answered": true
+    },
+    "グループで": {
+      "answered": true
+    },
+    "色-いろ": {
+      "answered": false
+    },
+    "ロッカールーム": {
+      "answered": true
+    },
+    "サングラス": {
+      "answered": false
+    },
+    "SNS": {
+      "answered": true
+    },
+    "壁-かべ": {
+      "answered": true
+    },
+    "問題-もんだい": {
+      "answered": false
+    },
+    "今月-こんげつ": {
+      "answered": true
+    },
+    "貼る-はる": {
+      "answered": true
+    },
+    "呼ぶ-よぶ": {
+      "answered": true
+    },
+    "喜ぶ-よろこぶ": {
+      "answered": true
+    },
+    "お大事に-おだいじに": {
+      "answered": false
+    },
+    "ダサい": {
+      "answered": false
+    },
+    "ヨーロッパ": {
+      "answered": false
+    },
+    "残業する-ざんぎょうする": {
+      "answered": false
+    },
+    "手-て": {
+      "answered": true
+    },
+    "詰まらない-つまらない": {
+      "answered": false
+    },
+    "ジョギング": {
+      "answered": true
+    },
+    "薄い-うすい": {
+      "answered": false
+    },
+    "きつい": {
+      "answered": true
+    },
+    "櫛-くし": {
+      "answered": true
+    },
+    "荷物-にもつ": {
+      "answered": true
+    },
+    "受ける-うける": {
+      "answered": false
+    },
+    "美しい-うつくしい": {
+      "answered": true
+    },
+    "痛い-いたい": {
+      "answered": true
+    },
+    "旦那さん-だんなさん": {
+      "answered": false
+    },
+    "おととい": {
+      "answered": false
+    },
+    "カーテン": {
+      "answered": false
+    },
+    "選ぶ-えらぶ": {
+      "answered": true
+    },
+    "苦手-にがて": {
+      "answered": true
+    },
+    "日焼け止め-ひやけどめ": {
+      "answered": false
+    },
+    "始める-はじめる": {
+      "answered": true
+    },
+    "間-あいだ": {
+      "answered": false
+    },
+    "クラスメイト": {
+      "answered": false
+    },
+    "日陰-ひかげ": {
+      "answered": false
+    },
+    "祖母-そぼ": {
+      "answered": true
+    },
+    "結婚式-けっこんしき": {
+      "answered": false
+    },
+    "テープ": {
+      "answered": true
+    },
+    "どこか": {
+      "answered": false
+    },
+    "シャワー": {
+      "answered": true
+    },
+    "連絡する-れんらくする": {
+      "answered": true
+    },
+    "原因-げんいん": {
+      "answered": true
+    },
+    "卓球-たっきゅう": {
+      "answered": true
+    },
+    "デオドラント": {
+      "answered": false
+    },
+    "残念-ざんねん": {
+      "answered": false
+    },
+    "シャトルバス": {
+      "answered": false
+    },
+    "返品する-へんぴんする": {
+      "answered": false
+    },
+    "絆創膏-ばんそうこう": {
+      "answered": true
+    },
+    "凄い-すごい": {
+      "answered": false
+    },
+    "貰う-もらう": {
+      "answered": true
+    },
+    "チキン": {
+      "answered": false
+    },
+    "キログラム": {
+      "answered": false
+    },
+    "石鹸-せっけん": {
+      "answered": true
+    },
+    "酷い-ひどい": {
+      "answered": false
+    },
+    "サイト": {
+      "answered": true
+    },
+    "マネージャー": {
+      "answered": false
+    },
+    "最悪-さいあく": {
+      "answered": false
+    },
+    "治る-なおる": {
+      "answered": true
+    },
+    "カメラ": {
+      "answered": true
+    },
+    "入れる-いれる": {
+      "answered": true
+    },
+    "交換する-こうかんする": {
+      "answered": true
+    },
+    "家具-かぐ": {
+      "answered": false
+    },
+    "どうしましたか": {
+      "answered": false
+    },
+    "別れる-わかれる": {
+      "answered": false
+    },
+    "感動する-かんどうする": {
+      "answered": true
+    },
+    "腕-うで": {
+      "answered": false
+    },
+    "居酒屋-いざかや": {
+      "answered": true
+    },
+    "だけど": {
+      "answered": false
+    },
+    "ゴキブリ": {
+      "answered": true
+    },
+    "弟-おとうと": {
+      "answered": true
+    },
+    "塗る-ぬる": {
+      "answered": true
+    },
+    "歌手-かしゅ": {
+      "answered": true
+    },
+    "厳しい-きびしい": {
+      "answered": true
+    },
+    "二十歳-はたち": {
+      "answered": false
+    },
+    "シリアル": {
+      "answered": false
+    },
+    "今学期-こんがっき": {
+      "answered": false
+    },
+    "一日間-いちにちかん": {
+      "answered": true
+    },
+    "絵本-えほん": {
+      "answered": false
+    },
+    "得意-とくい": {
+      "answered": false
+    },
+    "打つ-うつ": {
+      "answered": false
+    },
+    "空っぽ-からっぽ": {
+      "answered": false
+    },
+    "バックパック": {
+      "answered": false
+    },
+    "勝つ-かつ": {
+      "answered": false
+    },
+    "演技-えんぎ": {
+      "answered": true
+    },
+    "ベジタリアン": {
+      "answered": true
+    },
+    "選手-せんしゅ": {
+      "answered": false
+    },
+    "お疲れ様でした-おつかれさまでした": {
+      "answered": true
+    },
+    "場所-ばしょ": {
+      "answered": true
+    },
+    "生物学-せいぶつがく": {
+      "answered": false
+    },
+    "住所-じゅうしょ": {
+      "answered": false
+    },
+    "ソファ": {
+      "answered": true
+    },
+    "遊園地-ゆうえんち": {
+      "answered": false
+    },
+    "何人-なんにん": {
+      "answered": true
+    },
+    "十歳-じゅっさい": {
+      "answered": false
+    },
+    "悪い-わるい": {
+      "answered": false
+    },
+    "プログラミング": {
+      "answered": false
+    },
+    "焼く-やく": {
+      "answered": true
+    },
+    "そうですね": {
+      "answered": false
+    },
+    "メイン": {
+      "answered": false
+    },
+    "ゆか": {
+      "answered": true
+    },
+    "離れる-はなれる": {
+      "answered": true
+    },
+    "低い-ひくい": {
+      "answered": false
+    },
+    "やった": {
+      "answered": true
+    },
+    "要る-いる": {
+      "answered": false
+    },
+    "トイレ": {
+      "answered": false
+    },
+    "奥さん-おくさん": {
+      "answered": false
+    },
+    "毎年-まいとし": {
+      "answered": false
+    },
+    "首-くび": {
+      "answered": false
+    },
+    "カジュアル": {
+      "answered": false
+    },
+    "量る-はかる": {
+      "answered": true
+    },
+    "マンション": {
+      "answered": true
+    },
+    "べたべた-ベタベタ": {
+      "answered": false
+    },
+    "買い物リスト-かいものリスト": {
+      "answered": false
+    },
+    "切手-きって": {
+      "answered": false
+    },
+    "下着-したぎ": {
+      "answered": true
+    },
+    "殆ど-ほとんど": {
+      "answered": true
+    },
+    "プリントする": {
+      "answered": true
+    },
+    "レモン": {
+      "answered": false
+    },
+    "親戚-しんせき": {
+      "answered": false
+    },
+    "短い-みじかい": {
+      "answered": false
+    },
+    "門-もん": {
+      "answered": false
+    },
+    "けど": {
+      "answered": true
+    },
+    "ギフトカード": {
+      "answered": false
+    },
+    "柄-がら": {
+      "answered": false
+    },
+    "確認する-かくにんする": {
+      "answered": false
+    },
+    "シェフ": {
+      "answered": false
+    },
+    "新婦-しんぷ": {
+      "answered": false
+    },
+    "スリッパ": {
+      "answered": false
+    },
+    "飲み物-のみもの": {
+      "answered": false
+    },
+    "是非-ぜひ": {
+      "answered": false
+    },
+    "御菜-おかず": {
+      "answered": false
+    },
+    "会場-かいじょう": {
+      "answered": true
+    },
+    "小麦粉-こむぎこ": {
+      "answered": false
+    },
+    "だけ": {
+      "answered": true
+    },
+    "ブーツ": {
+      "answered": false
+    },
+    "商品-しょうひん": {
+      "answered": false
+    },
+    "ゲスト": {
+      "answered": true
+    },
+    "御金-おかね": {
+      "answered": true
+    },
+    "他-ほか": {
+      "answered": true
+    },
+    "腕時計-うでどけい": {
+      "answered": true
+    },
+    "タスク": {
+      "answered": false
+    },
+    "ワンピース": {
+      "answered": false
+    },
+    "薬局-やっきょく": {
+      "answered": true
+    },
+    "メディア": {
+      "answered": true
+    },
+    "ズボン": {
+      "answered": false
+    },
+    "妹-いもうと": {
+      "answered": false
+    },
+    "八歳-はっさい": {
+      "answered": false
+    },
+    "メニュー": {
+      "answered": false
+    },
+    "ハンカチ": {
+      "answered": false
+    },
+    "クリニック": {
+      "answered": true
+    },
+    "かき氷-かきごおり": {
+      "answered": true
+    },
+    "頭-あたま": {
+      "answered": true
+    },
+    "お化け屋敷-おばけやしき": {
+      "answered": true
+    },
+    "きっと": {
+      "answered": true
+    },
+    "大事-だいじ": {
+      "answered": false
+    },
+    "今年-ことし": {
+      "answered": false
+    },
+    "オフィスアワー": {
+      "answered": false
+    },
+    "一応-いちおう": {
+      "answered": true
+    },
+    "祖父-そふ": {
+      "answered": true
+    },
+    "手作り-てづくり": {
+      "answered": true
+    },
+    "留学生-りゅうがくせい": {
+      "answered": true
+    },
+    "シャンプー": {
+      "answered": false
+    },
+    "ストレス": {
+      "answered": false
+    },
+    "歯ブラシ-はブラシ": {
+      "answered": false
+    },
+    "指環-ゆびわ": {
+      "answered": false
+    },
+    "玄関-げんかん": {
+      "answered": false
+    },
+    "ラベル": {
+      "answered": false
+    },
+    "郵便局-ゆうびんきょく": {
+      "answered": false
+    },
+    "箱-はこ": {
+      "answered": false
+    },
+    "サンダル": {
+      "answered": false
+    },
+    "シーン": {
+      "answered": true
+    },
+    "革-かわ": {
+      "answered": true
+    },
+    "傷-きず": {
+      "answered": false
+    },
+    "姪-めい": {
+      "answered": false
+    },
+    "パートナー": {
+      "answered": true
+    },
+    "よ": {
+      "answered": false
+    },
+    "スケジュール": {
+      "answered": true
+    },
+    "自転車-じてんしゃ": {
+      "answered": false
+    },
+    "一歳-いっさい": {
+      "answered": false
+    },
+    "新郎-しんろう": {
+      "answered": true
+    },
+    "高校-こうこう": {
+      "answered": false
+    },
+    "複雑-ふくざつ": {
+      "answered": true
+    },
+    "教科書-きょうかしょ": {
+      "answered": true
+    },
+    "コンディショナー": {
+      "answered": false
+    },
+    "零時-れいじ": {
+      "answered": false
+    },
+    "方法-ほうほう": {
+      "answered": false
+    },
+    "ペット": {
+      "answered": true
+    },
+    "列-れつ": {
+      "answered": false
+    },
+    "がおすすめです": {
+      "answered": true
+    },
+    "最高-さいこう": {
+      "answered": false
+    },
+    "ダイニング": {
+      "answered": false
+    },
+    "雰囲気-ふんいき": {
+      "answered": false
+    },
+    "花瓶-かびん": {
+      "answered": false
+    },
+    "どうしよう": {
+      "answered": true
+    },
+    "最近-さいきん": {
+      "answered": true
+    },
+    "東-ひがし": {
+      "answered": true
+    },
+    "ドラッグストア": {
+      "answered": true
+    },
+    "甥-おい": {
+      "answered": true
+    },
+    "人形-にんぎょう": {
+      "answered": false
+    },
+    "欲しい-ほしい": {
+      "answered": true
+    },
+    "学ぶ-まなぶ": {
+      "answered": true
+    },
+    "習う-ならう": {
+      "answered": true
+    },
+    "ヨーグルト": {
+      "answered": false
+    }
+  },
+  "fav_cycle": 9,
+  "fav_probability": 7
+}

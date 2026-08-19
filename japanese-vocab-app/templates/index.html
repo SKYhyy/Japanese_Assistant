@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>日语词汇复习</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>日语词汇复习</h1>
+            <div class="stats">
+                <span>进度: <span id="progress">0</span></span>
+                <span>正确率: <span id="accuracy">0%</span></span>
+            </div>
+        </header>
+
+        <main>
+            <div id="question-area" class="question-area">
+                <div class="question-type" id="question-type">选择题</div>
+                <div class="pos-display" id="pos-display"></div>
+                <div class="question-text" id="question-text">加载中...</div>
+
+                <!-- Choice options -->
+                <div id="choice-options" class="options hidden">
+                    <button class="option-btn" data-value="0"></button>
+                    <button class="option-btn" data-value="1"></button>
+                    <button class="option-btn" data-value="2"></button>
+                    <button class="option-btn" data-value="3"></button>
+                    <button id="choice-submit-btn" class="submit-btn">提交答案</button>
+                </div>
+
+                <!-- Input field -->
+                <div id="input-area" class="input-area hidden">
+                    <input type="text" id="answer-input" placeholder="请输入日文" autocomplete="off">
+                    <button id="submit-btn" class="submit-btn">提交</button>
+                </div>
+            </div>
+
+            <!-- Result display -->
+            <div id="result-area" class="result-area hidden">
+                <div class="result-header">
+                    <div class="result-icon" id="result-icon"></div>
+                    <div class="result-message" id="result-message"></div>
+                </div>
+                <div class="all-forms" id="all-forms"></div>
+                <div class="favorite-container">
+                    <span id="favorite-star" class="star-icon">☆</span>
+                </div>
+                <div class="stats-info">
+                    <span>正确: <span id="correct-count">0</span></span>
+                    <span>错误: <span id="wrong-count">0</span></span>
+                </div>
+                <div class="weight-adjust">
+                    <span>权重: </span>
+                    <span id="calculated-weight">0</span>
+                    <span>(调整: </span>
+                    <button id="weight-minus" class="weight-btn">-</button>
+                    <span id="weight-fix">0</span>
+                    <button id="weight-plus" class="weight-btn">+</button>
+                    <span>)</span>
+                </div>
+                <button id="next-btn" class="next-btn">下一题</button>
+            </div>
+        </main>
+
+        <footer>
+            <div class="vocab-info">
+                词库: {{ total_vocab }} 总词汇 | 收藏: <span id="favorites-progress">0/0</span>
+            </div>
+        </footer>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

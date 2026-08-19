@@ -1,0 +1,3430 @@
+{
+  "total_answered": 1897,
+  "correct_count": 1684,
+  "word_stats": {
+    "ルームメイト": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ドキュメンタリー": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "壊れる": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "アメリカ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "鍋": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "辞める": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "四時(間)": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "父": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "耳": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "私達": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "健康的": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "フィクション": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "チーズ": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "点ける": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "上がる": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "千": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "レシピ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "来週": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "使う": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "作る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "頃": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "パソコン": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "撮る": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "午前": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "生": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "洗う": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "カレー": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "花見": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "玩具": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "ペン": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "十匹": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "兄弟": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "寝る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "戻る": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ポストカード": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "一人": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "村": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ロブスター": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "狭い": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "油っ濃い": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "ポスター": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "餅": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "カプチーノ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "雪": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "茶色い": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "チケット": {
+      "correct": 1,
+      "wrong": 2
+    },
+    "雨": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "服": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "西口": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "家族": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "今": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "布団": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "タブレット": {
+      "correct": 0,
+      "wrong": 2
+    },
+    "面白い": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "椅子": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "チェス": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "忘れる": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "早い": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "さつまいも": {
+      "correct": 1,
+      "wrong": 3
+    },
+    "に住んでいます": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "洗濯機": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "暗い": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "豆腐": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "三階": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "すぐ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "パンケーキ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "大変": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "スピーカー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "手袋": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "炒飯": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "四分": {
+      "correct": 0,
+      "wrong": 3
+    },
+    "レジ袋": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "スーツケース": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "船": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "壊す": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "話": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "柔道": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "麒麟": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "店員": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "御寺": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "煩い": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "見る": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ブラジル": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "歩く": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "原宿": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "記事": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アクション": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "何匹": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "本棚": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "温かい": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "人": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "切る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "クローゼット": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "コーナー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "小さい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "動画": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "外": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "初めまして": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ニュース": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "お名前は": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "成る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "バレエ": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "難しい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "コインロッカー": {
+      "correct": 0,
+      "wrong": 3
+    },
+    "欲しい": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "泊まる": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "ヘッドホン": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "遠い": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "飲む": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "危ない": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "バンド": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "大晦日": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ステージ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "黒い": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ホテル": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "行く": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "そろそろ": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "ボードゲーム": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "水": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "借りる": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "バス": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "苺": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "食堂": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "九日": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "入る": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "リモコン": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "ドラマ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "富士山": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "吸う": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "パレード": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "できる": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "終わる": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "お客さん": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "光る": {
+      "correct": 6,
+      "wrong": 1
+    },
+    "重い": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ラジオ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "三匹": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "診察室": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "こちら": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "カラオケ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "開く": {
+      "correct": 3,
+      "wrong": 7
+    },
+    "疲れる": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "大学": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "出かける": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "半": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "知る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "余り": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "レディース": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "キッチン": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "エスクレーター": {
+      "correct": 0,
+      "wrong": 2
+    },
+    "サイン": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "着る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "周る": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "スーパー": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "初めて": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "周り": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "妹さん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "マンゴー": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "帽子": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "スポーツ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "読む": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "する": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "週末": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "汚い": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "浴びる": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "優しい": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "テニス": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "書く": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "と言います": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "豆乳": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ところ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "引っ越す": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "本当に": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "本屋": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "席": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ホーム": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "楽しい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ブラウス": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "アニソン": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "並ぶ": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "ボロボロ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "パン": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ある": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "予約する": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "冷蔵庫": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "イギリス": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "廿日": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "ダンス": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "野菜": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "勉強する": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "キーボード": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "八匹": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "専攻": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "仕事": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ライオン": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "広い": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "賑やか": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "予定": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "良い": {
+      "correct": 2,
+      "wrong": 2
+    },
+    "ネックレス": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "走る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "寮": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "かかる": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "チェックイン": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "四年生": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "スムージー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ニューヨーク": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "今から": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "鳥": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "後ろ": {
+      "correct": 0,
+      "wrong": 2
+    },
+    "暑い": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "出口": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "急ぐ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "豚カツ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "言う": {
+      "correct": 5,
+      "wrong": 1
+    },
+    "パンダ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "別": {
+      "correct": 0,
+      "wrong": 0
+    },
+    "冷たい": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "コーヒーメーカー": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "欲する": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "バスケットボール": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ジーンズ": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "ツアー": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "学ぶ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "渡る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "泳ぐ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "森": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "帰る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "ドイツ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "太鼓": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "コーチ": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "具合が悪い": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "六日": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "屋台": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "六つ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "天麩羅": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "イルミネーション": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "牛乳": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "ジュース": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "コーラ": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "十分": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ホットドッグ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ケーブル": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "安い": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "台湾": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ゆっくりする": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "沖縄": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "五日": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "お皿": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "日": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "兔": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "サークル": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "食物": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "寒い": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "紹介する": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "座る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "始まる": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "熱": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "字": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ステーキ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "音楽": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "咲く": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "まだ": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "送る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "人参": {
+      "correct": 1,
+      "wrong": 2
+    },
+    "七日": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "デパート": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "エアコン": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "九月": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "鍵": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "塩": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "カフェ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "どんな": {
+      "correct": 1,
+      "wrong": 2
+    },
+    "改札": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "幾つ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "サッカー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "安全": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "三分": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "出る": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "ホラー": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "いつも": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ベトナム": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "高い": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "可愛い": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "歌う": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "マスク": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "夫": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "コンビニ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ノンフィクション": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ボランテイア": {
+      "correct": 0,
+      "wrong": 2
+    },
+    "チームメイト": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "医者": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "忙しい": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "注文する": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "ケーキ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "木": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "マグネット": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "電話する": {
+      "correct": 5,
+      "wrong": 0
+    },
+    "クルーズ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ジム": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "妻": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "ビール": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "歌舞伎": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "お兄さん": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ビーフシチュー": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "遅れる": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "掃除機": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "六分": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "綺麗": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "海亀": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "猫": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "財布": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "着く": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "ココア": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ください": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "涼しい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "払う": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "撫でる": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "御家族": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "遊ぶ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "クッキー": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "スペインご": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "コンセント": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "フランス": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "後": {
+      "correct": 2,
+      "wrong": 2
+    },
+    "地下": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ギフトショップ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "脱ぐ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "今晩": {
+      "correct": 1,
+      "wrong": 2
+    },
+    "どの": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "ふわふわ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "兄": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ナイフ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "パーカー": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "風邪を引く": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ネクタイ": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "花火": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "暇": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "誕生日": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "バター": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "大きい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "スープ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ぐらい": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "見つける": {
+      "correct": 4,
+      "wrong": 1
+    },
+    "探す": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "甘い": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "クレジットカード": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "パスポート": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "写真": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "お母さん": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "もうすぐ": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "景色": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "先週": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "鞄": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "城": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "二日": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "日本": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "救急車": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "モノレール": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "お子さん": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "母": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "住む": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "隅": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "よく": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "前": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "怒る": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "焼きそば": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "地下鉄": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "コート": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アラーム": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ポップコーン": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "プリンター": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ハムスター": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "歳": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ハンバーガー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "弁当": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "バドミントン": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "白い": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "塩っぱい": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "韓国": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ターミナル": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "青い": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "曇": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "待つ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "十日": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ポテトチップス": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "休む": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "季節": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "キャンパス": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "グレー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "一番": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "バス停": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "一日": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "電気屋": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "定食": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "スケート": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "元気": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "親切": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "開ける": {
+      "correct": 0,
+      "wrong": 4
+    },
+    "ティッシュ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "苦い": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "チョコレート": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "パイ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "レシート": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "温泉": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "豚肉": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "キーホルダー": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "コンテスト": {
+      "correct": 1,
+      "wrong": 2
+    },
+    "七月": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "十四日": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "カメレオン": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "不味い": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "又明日": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "サーフィン": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "時間": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "食べる": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "御酒": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "会う": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "メールする": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "祖父母": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ジャズ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "上": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "部屋": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "色々": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "コミュニティーセンター": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "コメディ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "会社": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "テスト": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "現金": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ゲーミング": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "ネットで": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "話す": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "ラーメン": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "マウス": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "島": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "左": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "休み": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "聞く": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "カウントダウン": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "インチ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "階段": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "家賃": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "港": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "楽しみ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "踊る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "うち": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "うどん": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "同僚": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "建物": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ピザ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "ブランケット": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "質問": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "履く": {
+      "correct": 0,
+      "wrong": 0
+    },
+    "一分": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "菌": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "緑": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "寝坊する": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "長い": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "又": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "駅員": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "魚": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "軽い": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "ミステリー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "でも": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "トマト": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "七つ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "御風呂": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "暖房": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "学生": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "買う": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "山羊": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "数学": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "神社": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "大家": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "お父さん": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "新しい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "試合": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "ブログ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "秋": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "乗り換え": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "鼻": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "動物園": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "宿題": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "いる": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "ぬいぐるみ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "ハンドジェル": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "御飯": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "馬鈴薯": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "夏": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "インスタント": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "スタッフ": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "美術館": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "オリエンテーション": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "娘": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "素敵": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "これから": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "恋愛": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "アレルギー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "棚": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アイスクリーム": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "リビング": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "赤い": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "から": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "四月": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "傘": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "じゃあ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "習う": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "もう": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "料理": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "九人": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "エンジニア": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アクセサリ": {
+      "correct": 1,
+      "wrong": 2
+    },
+    "新幹線": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "電話番号": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "先月": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "近い": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "フィリピン": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "キャンセルする": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "クライアント": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "ロック": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "大丈夫": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "ゴミ箱": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "来る": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "日本人": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "いらっしゃい": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "八つ": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "お菓子": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "六百": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "出身": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "まで": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "必ず": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ちょっと": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "肉": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ノート": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "靴下": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "締切": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "とても": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "入口": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ソース": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "予約": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "池": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "蕎麦": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "窓": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "何": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アーティスト": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "一週間": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ヨーグルト": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "ハロウィン": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "皆": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "隣": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "キラキラ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "お姉さん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "毎週": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "御祭": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "プレゼント": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "一人で": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "頑張る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "クリスマス": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "四つ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "弟さん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "後で": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "綿飴": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "町": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "車": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ジャケット": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "何も": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ファーストフード": {
+      "correct": 1,
+      "wrong": 2
+    },
+    "駅": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ミーティング": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "ワイン": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "プロテインバー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "彼女": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "乗る": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "セール": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ええと": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "かっこいい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "たくさん": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "レストラン": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "晴れ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "奥": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "味噌汁": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "スカート": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "タクシー": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "水族館": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "グッズ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "プレゼン": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "零": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "御茶": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "紫": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "午後": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "次": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "薬": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "幾ら": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "パズル": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "サラダ": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "最後": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "スプーン": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "終点": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "ワイヤレス": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "ヨガ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "百円ショップ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "昨日": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ショッピングセンター": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "遅い": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "ドア": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "テレビ": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "ポップス": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "友達": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "古い": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "真(ん)中": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "まあまあ": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "切符": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "お粥": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "来月": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "途中で": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "先ず": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "刺身": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "御手洗": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "蜜柑": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "玉葱": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "リゾート": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ビタミン": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "春": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "オフィス": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "空港": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "デザート": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "結構": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ロビー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "起きる": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "よろしくお願いします": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "(大)好き": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "月、火、水、木、金、土、日曜日": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "メンズ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "美味しい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "姉": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "Tシャツ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "従兄弟": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "調べる": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "チョコバナナ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "どのぐらい": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "今日": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "湖": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "お洒落": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "四日": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ベッド": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "雑誌": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "授業": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "公園": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "紅茶": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "八日": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "イベント": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "真面目": {
+      "correct": 3,
+      "wrong": 1
+    },
+    "ミニゴルフ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "冬": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "事故": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ドレス": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "茶碗": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "黒胡椒": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "スーツ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "イルカ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "警察": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "スパ": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "タコ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "英語": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "レッスン": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "時々": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "病院": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "図書館": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "S、M、Lサイズ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "辺り": {
+      "correct": 0,
+      "wrong": 3
+    },
+    "店": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "何年生": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "窓側": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "引き出し": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "スキー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "七時(間)": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "オレンジ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "口": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "新鮮": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アニメ": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "空手": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "右": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "いい": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "スノボ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "電池": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "〇": {
+      "correct": 2,
+      "wrong": 1
+    },
+    "レジ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "家": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "四人": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "一匹": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "タオル": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "二人": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "弁護士": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "バー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "一つ": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "プロジェクト": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "レビュー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ソウル": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "醤油": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "何時": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "インドネシア": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "何日間": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "学校": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "ファンタジー": {
+      "correct": 0,
+      "wrong": 2
+    },
+    "花": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "中国": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "早く": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "マフラー": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "ポイントカード": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ベンチ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "少し": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "一日中": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "パーティー": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "サンドイッチ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "パスワード": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "人気": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "海外": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "赤ちゃん": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ストロー": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "オーストラリア": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "一階": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "パフォーマンス": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "水泳": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "俳優": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "同じ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "卵": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "駐車場": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "眠い": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "九つ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "セーター": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "バレーボール": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "全然": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "鴨": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "食べ放題": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "自販機": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "漫画": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "十階": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "牛肉": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "下": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "抹茶": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "天気": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "六階": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "有名": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ビジネス": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "九時(間)": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "大会": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ちゃんと": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "アパート": {
+      "correct": 4,
+      "wrong": 0
+    },
+    "デート": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アルバム": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "飛行機": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "全部で": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "野球": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "福岡": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "パスタ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "トロント": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "フライドポテト": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "都市": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "ピンク": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "近く": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "トースト": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "プール": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "電子レンジ": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "牛丼": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "明るい": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "目": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "両親": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "ブロッコリー": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "映画館": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "物": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "無料": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "昼休み": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "電車": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "八階": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "練習": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "御土産": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "八千": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "文化": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "猿": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "三日": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "六匹": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "ドーナツ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "言語": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "静か": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "三千": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "八百": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "北海道": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "フライドチキン": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "パイナップル": {
+      "correct": 0,
+      "wrong": 2
+    },
+    "八分": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "もっと": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "十": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "息子": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "籠": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "二十四日": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "五つ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "値段": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "どうやって": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "西瓜": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "遅くまで": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "お握り": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "多分": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "果物": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "カップ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "コンサート": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "先生": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "スマホ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "彼氏": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "犬": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "山": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "三百": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "箸": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "スキル": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "何時間": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "絵": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "受付": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "カナダ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "畳": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アナウンス": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "去年": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "立派": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "水着": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "今週": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "林檎": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "百": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "どう": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "買い物": {
+      "correct": 0,
+      "wrong": 1
+    },
+    "フェンス": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "モニター": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "三つ": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "教室": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "どこ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "グラム": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "机": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "どうしましょうか": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "道": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "フォーク": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "家事": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "靴": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "アイスコーヒー": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "二つ": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "御両親": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "旅行": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "砂糖": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "広場": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "今夜": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "今度": {
+      "correct": 0,
+      "wrong": 0
+    },
+    "テーブル": {
+      "correct": 1,
+      "wrong": 1
+    },
+    "監督": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "一緒に": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "足": {
+      "correct": 3,
+      "wrong": 0
+    },
+    "便利": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "エレベーター": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "カラフル": {
+      "correct": 1,
+      "wrong": 0
+    },
+    "地図": {
+      "correct": 2,
+      "wrong": 0
+    },
+    "子供": {
+      "correct": 2,
+      "wrong": 0
+    }
+  }
+}
